@@ -25,6 +25,20 @@ enum DeviceBridge {
         }
       }
 
+    FlutterMethodChannel(name: "gymmane/widgets", binaryMessenger: messenger)
+      .setMethodCallHandler { call, result in
+        guard call.method == "group" else {
+          result(FlutterMethodNotImplemented)
+          return
+        }
+        let id = "group.com.gymmane.app"
+        guard let path = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: id)?.path else {
+          result(nil)
+          return
+        }
+        result(["id": id, "path": path])
+      }
+
     FlutterMethodChannel(name: "gymmane/haptics", binaryMessenger: messenger)
       .setMethodCallHandler { call, result in
         guard call.method == "buzz" else {

@@ -81,7 +81,6 @@ class _ButtonNavScrim extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final bar = MediaQuery.viewPaddingOf(context).bottom;
-    // iOS never reports gesture insets, so zero only means buttons on Android.
     final buttons = defaultTargetPlatform == TargetPlatform.android && MediaQuery.systemGestureInsetsOf(context).left == 0;
     return Stack(
       children: [
