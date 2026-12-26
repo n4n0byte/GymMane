@@ -970,7 +970,7 @@ class SettingsScreen extends StatelessWidget {
               (PhosphorIconsRegular.person, t.addBodyWidget, () => _addWidget(context, 'BodyWidgetProvider')),
               (PhosphorIconsRegular.checkCircle, t.addTodayWidget, () => _addWidget(context, 'TodayWidgetProvider')),
               (PhosphorIconsRegular.calendarCheck, t.addWeekWidget, () => _addWidget(context, 'WeekWidgetProvider')),
-              if (!kIsWeb && Platform.isAndroid)
+              if (onMobile)
                 (PhosphorIconsRegular.listBullets, t.addMusclesWidget, () => _addWidget(context, 'MusclesWidgetProvider')),
           ], hints: [
             t.widgetHintActivity,
@@ -978,7 +978,7 @@ class SettingsScreen extends StatelessWidget {
             t.widgetHintBody,
             t.widgetHintToday,
             t.widgetHintWeek,
-            if (!kIsWeb && Platform.isAndroid) t.widgetHintMuscles,
+            if (onMobile) t.widgetHintMuscles,
           ]),
           if (!kIsWeb && Platform.isAndroid) ...[
             const SizedBox(height: 12),

@@ -4,3 +4,4 @@
 "NSHealthShareUsageDescription" = "GymMane lee tus pasos, sueño y datos del corazón de Salud para mostrarlos junto a tu entrenamiento.";
 "NSHealthUpdateUsageDescription" = "GymMane guarda tus entrenos terminados en Salud.";
 "Start workout" = "Empezar entreno";
+"NSBluetoothAlwaysUsageDescription" = "GymMane lee tu pulso desde un pulsómetro Bluetooth mientras entrenas.";

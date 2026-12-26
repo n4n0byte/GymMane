@@ -15,3 +15,5 @@
 "widget_protein_desc" = "بروتينك اليوم. اضغط الأسفل لإضافة مشروبك.";
 "widget_kcal_name" = "السعرات الحرارية";
 "widget_kcal_desc" = "سعرات اليوم ومغذياته الكبرى.";
+"widget_muscles_name" = "المجموعات لكل عضلة";
+"widget_muscles_desc" = "مجموعاتك هذا الأسبوع لكل عضلة، كقائمة";

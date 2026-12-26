@@ -303,6 +303,18 @@ struct BodyWidget: Widget {
   }
 }
 
+struct MusclesWidget: Widget {
+  var body: some WidgetConfiguration {
+    StaticConfiguration(kind: "MusclesWidget", provider: ImageProvider(key: "muscles_img")) { entry in
+      ImageWidgetView(entry: entry)
+    }
+    .configurationDisplayName("widget_muscles_name")
+    .description("widget_muscles_desc")
+    .supportedFamilies([.systemLarge])
+    .edgeToEdge()
+  }
+}
+
 struct TodayWidget: Widget {
   var body: some WidgetConfiguration {
     StaticConfiguration(kind: "TodayWidget", provider: TodayProvider()) { entry in
@@ -337,11 +349,11 @@ struct GymManeWidgetBundle: WidgetBundle {
     if #available(iOS 16.2, *) {
       return WidgetBundleBuilder.buildBlock(
         HeatmapWidget(), StatsWidget(), BodyWidget(), TodayWidget(), WeekWidget(),
-        WaterWidget(), ProteinWidget(), KcalWidget(), WorkoutLiveActivity())
+        WaterWidget(), ProteinWidget(), KcalWidget(), MusclesWidget(), WorkoutLiveActivity())
     } else {
       return WidgetBundleBuilder.buildBlock(
         HeatmapWidget(), StatsWidget(), BodyWidget(), TodayWidget(), WeekWidget(),
-        WaterWidget(), ProteinWidget(), KcalWidget())
+        WaterWidget(), ProteinWidget(), KcalWidget(), MusclesWidget())
     }
   }
 }

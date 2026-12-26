@@ -15,3 +15,5 @@
 "widget_protein_desc" = "오늘의 단백질. 아래를 탭하면 셰이크를 추가해요.";
 "widget_kcal_name" = "칼로리";
 "widget_kcal_desc" = "오늘의 칼로리와 탄단지.";
+"widget_muscles_name" = "근육별 세트";
+"widget_muscles_desc" = "이번 주 근육별 세트 수를 목록으로";

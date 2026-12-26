@@ -47,7 +47,7 @@ flutter test          # 350+ tests, all of them should pass
 flutter run
 ```
 
-Requires Flutter 3.41+ (Dart 3.11+). Android only for now.
+Requires Flutter 3.41+ (Dart 3.11+). For iOS see [IOS.md](IOS.md).
 
 ## Where things live
 

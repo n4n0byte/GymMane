@@ -491,10 +491,12 @@ class SnowLayer extends StatefulWidget {
 class SnowLayerState extends State<SnowLayer> with SingleTickerProviderStateMixin, WidgetsBindingObserver {
   static final SnowController controller = SnowController();
   static const _shakes = MethodChannel('gymmane/shake');
+  static bool get _canShake =>
+      !kIsWeb && (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS);
   bool _listening = false;
 
   void _listen(bool on) {
-    if (on == _listening || kIsWeb || defaultTargetPlatform != TargetPlatform.android) return;
+    if (on == _listening || !_canShake) return;
     _listening = on;
     if (on) {
       _shakes.setMethodCallHandler((call) async {

@@ -15,3 +15,5 @@
 "widget_protein_desc" = "আজকের প্রোটিন। শেক যোগ করতে নিচে ট্যাপ করো।";
 "widget_kcal_name" = "ক্যালরি";
 "widget_kcal_desc" = "আজকের ক্যালরি আর ম্যাক্রো।";
+"widget_muscles_name" = "প্রতি পেশির সেট";
+"widget_muscles_desc" = "এই সপ্তাহে প্রতিটি পেশির আপনার সেট, তালিকা আকারে";

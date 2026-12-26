@@ -16,6 +16,11 @@
 		6F1A0000C0DE000000000221 /* AppIconBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000220 /* AppIconBridge.swift */; };
 		6F1A0000C0DE000000000066 /* IncomingBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000056 /* IncomingBridge.swift */; };
 		6F1A0000C0DE000000000067 /* HealthBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000057 /* HealthBridge.swift */; };
+		6F1A0000C0DE000000000231 /* Presenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000230 /* Presenter.swift */; };
+		6F1A0000C0DE000000000233 /* StrapBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000232 /* StrapBridge.swift */; };
+		6F1A0000C0DE000000000235 /* ShakeBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000234 /* ShakeBridge.swift */; };
+		6F1A0000C0DE000000000237 /* VideoBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000236 /* VideoBridge.swift */; };
+		6F1A0000C0DE000000000239 /* BackupBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1A0000C0DE000000000238 /* BackupBridge.swift */; };
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
 		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
@@ -88,6 +93,11 @@
 		6F1A0000C0DE000000000055 /* VoiceBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceBridge.swift; sourceTree = "<group>"; };
 		6F1A0000C0DE000000000056 /* IncomingBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomingBridge.swift; sourceTree = "<group>"; };
 		6F1A0000C0DE000000000057 /* HealthBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthBridge.swift; sourceTree = "<group>"; };
+		6F1A0000C0DE000000000230 /* Presenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Presenter.swift; sourceTree = "<group>"; };
+		6F1A0000C0DE000000000232 /* StrapBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrapBridge.swift; sourceTree = "<group>"; };
+		6F1A0000C0DE000000000234 /* ShakeBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShakeBridge.swift; sourceTree = "<group>"; };
+		6F1A0000C0DE000000000236 /* VideoBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoBridge.swift; sourceTree = "<group>"; };
+		6F1A0000C0DE000000000238 /* BackupBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupBridge.swift; sourceTree = "<group>"; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
 		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
 		331C807B294A618700263BE5 /* RunnerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerTests.swift; sourceTree = "<group>"; };
@@ -195,6 +205,11 @@
 				6F1A0000C0DE000000000220 /* AppIconBridge.swift */,
 				6F1A0000C0DE000000000056 /* IncomingBridge.swift */,
 				6F1A0000C0DE000000000057 /* HealthBridge.swift */,
+				6F1A0000C0DE000000000230 /* Presenter.swift */,
+				6F1A0000C0DE000000000232 /* StrapBridge.swift */,
+				6F1A0000C0DE000000000234 /* ShakeBridge.swift */,
+				6F1A0000C0DE000000000236 /* VideoBridge.swift */,
+				6F1A0000C0DE000000000238 /* BackupBridge.swift */,
 			);
 			path = Bridges;
 			sourceTree = "<group>";
@@ -507,6 +522,11 @@
 				6F1A0000C0DE000000000221 /* AppIconBridge.swift in Sources */,
 				6F1A0000C0DE000000000066 /* IncomingBridge.swift in Sources */,
 				6F1A0000C0DE000000000067 /* HealthBridge.swift in Sources */,
+				6F1A0000C0DE000000000231 /* Presenter.swift in Sources */,
+				6F1A0000C0DE000000000233 /* StrapBridge.swift in Sources */,
+				6F1A0000C0DE000000000235 /* ShakeBridge.swift in Sources */,
+				6F1A0000C0DE000000000237 /* VideoBridge.swift in Sources */,
+				6F1A0000C0DE000000000239 /* BackupBridge.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -15,3 +15,5 @@
 "widget_protein_desc" = "आज का प्रोटीन। शेक जोड़ने के लिए नीचे टैप करें।";
 "widget_kcal_name" = "कैलोरी";
 "widget_kcal_desc" = "आज की कैलोरी और मैक्रो।";
+"widget_muscles_name" = "हर मांसपेशी के सेट";
+"widget_muscles_desc" = "इस हफ़्ते हर मांसपेशी के आपके सेट, सूची के रूप में";

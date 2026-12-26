@@ -15,3 +15,5 @@
 "widget_protein_desc" = "Tu proteína de hoy. Toca abajo para añadir tu batido.";
 "widget_kcal_name" = "Calorías";
 "widget_kcal_desc" = "Las calorías y macros de hoy.";
+"widget_muscles_name" = "Series por músculo";
+"widget_muscles_desc" = "Tus series de la semana por músculo, en lista";

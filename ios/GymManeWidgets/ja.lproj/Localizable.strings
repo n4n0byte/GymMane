@@ -15,3 +15,5 @@
 "widget_protein_desc" = "今日のたんぱく質。下をタップするとシェイクを追加します。";
 "widget_kcal_name" = "カロリー";
 "widget_kcal_desc" = "今日のカロリーとマクロ。";
+"widget_muscles_name" = "筋肉ごとのセット数";
+"widget_muscles_desc" = "今週の筋肉ごとのセット数をリストで";

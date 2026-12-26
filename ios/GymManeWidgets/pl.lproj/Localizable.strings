@@ -15,3 +15,5 @@
 "widget_protein_desc" = "Twoje białko dziś. Dotknij dołu, aby dodać shake.";
 "widget_kcal_name" = "Kalorie";
 "widget_kcal_desc" = "Dzisiejsze kalorie i makro.";
+"widget_muscles_name" = "Serie na mięsień";
+"widget_muscles_desc" = "Twoje serie z tego tygodnia na każdy mięsień, jako lista";

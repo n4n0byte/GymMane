@@ -10,5 +10,9 @@ enum Bridges {
     IncomingBridge.register(with: messenger)
     HealthBridge.register(with: messenger)
     AppIconBridge.register(with: messenger)
+    StrapBridge.register(with: messenger)
+    ShakeBridge.register(with: messenger)
+    VideoBridge.register(with: messenger)
+    BackupBridge.register(with: messenger)
   }
 }

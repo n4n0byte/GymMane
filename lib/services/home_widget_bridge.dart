@@ -101,7 +101,7 @@ class HomeWidgetBridge {
       final bodySize = _ios ? const Size(320, 336) : const Size(320, 220);
       final todaySize = _ios ? const Size(155, 155) : const Size(120, 120);
       const weekSize = Size(320, 150);
-      const musclesSize = Size(320, 220);
+      final musclesSize = _ios ? const Size(320, 336) : const Size(320, 220);
       final week = [for (var i = 0; i < 7; i++) fit.isDayDone(i) && !fit.isDayPartial(i)];
       final levels = fit.heatmapWeeksFor(26);
       final heat = fit.muscleHeatOver(bodyDays);
@@ -148,13 +148,12 @@ class HomeWidgetBridge {
                 framed: framed,
               ),
         ),
-        if (!_ios)
-          (
-            'MusclesWidgetProvider',
-            musclesKey,
-            musclesSize,
-            (gc) => MusclesWidgetView(gc: gc, rows: fit.muscleProgress(7), size: musclesSize, framed: framed),
-          ),
+        (
+          'MusclesWidgetProvider',
+          musclesKey,
+          musclesSize,
+          (gc) => MusclesWidgetView(gc: gc, rows: fit.muscleProgress(7), size: musclesSize, framed: framed),
+        ),
         (
           'TodayWidgetProvider',
           todayKey,
@@ -243,7 +242,8 @@ class HomeWidgetBridge {
         for (var d = 1; d <= 7; d++) fit.routineOn(shiftDays(now, d - now.weekday)) != null ? '1' : '0',
       ];
       await HomeWidget.saveWidgetData<String>('today_week', plan.join());
-      await HomeWidget.saveWidgetData<String>('today_next_stamp', nextPlan == null ? null : _stamp(tomorrow));
+      // home_widget crashes on iOS when it is given null.
+      await HomeWidget.saveWidgetData<String>('today_next_stamp', nextPlan == null ? '' : _stamp(tomorrow));
       await HomeWidget.saveWidgetData<String>('week_start', _stamp(fit.weekStartDate));
       await HomeWidget.saveWidgetData<String>('week_first', '${fit.weekStartDay}');
       await HomeWidget.saveWidgetData<String>('week_done', [for (final d in week) d ? '1' : '0'].join());
@@ -262,11 +262,11 @@ class HomeWidgetBridge {
         ('TodayWidgetProvider', 'TodayWidget'),
         ('StatsWidgetProvider', 'StatsWidget'),
         ('WeekWidgetProvider', 'WeekWidget'),
+        ('MusclesWidgetProvider', 'MusclesWidget'),
       ]) {
         if (wants(android)) await _reload(android, ios);
       }
       if (!_ios) {
-        if (wants('MusclesWidgetProvider')) await _reload('MusclesWidgetProvider', 'MusclesWidgetProvider');
         for (final android in NutritionWidgets.providers) {
           if (wants(android)) await _reload(android, android);
         }

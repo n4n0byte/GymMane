@@ -1,11 +1,10 @@
-import 'dart:io';
-
-import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+
+import 'host.dart';
 
 const _channel = MethodChannel('gymmane/video');
 
-bool get videoExportAvailable => !kIsWeb && Platform.isAndroid;
+bool get videoExportAvailable => onMobile;
 
 class VideoWriter {
   VideoWriter._(this.path);

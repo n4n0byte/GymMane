@@ -15,3 +15,5 @@
 "widget_protein_desc" = "Proteinmu hari ini. Ketuk bagian bawah untuk menambah shake.";
 "widget_kcal_name" = "Kalori";
 "widget_kcal_desc" = "Kalori dan makro hari ini.";
+"widget_muscles_name" = "Set per otot";
+"widget_muscles_desc" = "Set minggu ini untuk tiap otot, dalam daftar";
